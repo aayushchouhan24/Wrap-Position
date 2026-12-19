@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+#canvas-container {
+    height: 100vh !important;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+.reel {
+    height: 100vh !important;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.small {
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 180px;
+    width: 320px;
+    background: #ff8d8d;
+}
+
+.big {
+    height: 80%;
+    width: 80%;
+    background: #b1ff8a;
+}
